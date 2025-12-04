@@ -1,0 +1,5 @@
+{
+  "name": "Mesa de Debates AI",
+  "description": "Uma ferramenta de brainstorming onde o usuário media um debate entre três personas de IA com perfis divergentes para validar ideias e produtos.",
+  "requestFramePermissions": []
+}
